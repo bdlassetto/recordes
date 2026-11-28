@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-27T01:48:24",
+ "generated_at": "2026-11-28T23:39:55",
  "tracks": {
   "bdl_race_valley_noprep": {
    "TOYO": [
@@ -152,6 +152,14 @@
      "t201": 6.976
     },
     {
+     "car": "bdl_gol_g4_wesley_toyo",
+     "date": "2026-11-28T23:05:54",
+     "pilot": "resende",
+     "rt": 0.165,
+     "sum": 7.196,
+     "t201": 7.031
+    },
+    {
      "car": "bdl_gol_ls",
      "date": "2026-11-23T02:15:18",
      "pilot": "Rafael",
@@ -245,11 +253,11 @@
     },
     {
      "car": "bdl_gol_quadrado_95_dta",
-     "date": "2026-11-23T00:36:19",
+     "date": "2026-11-28T22:57:44",
      "pilot": "Nunes",
-     "rt": 0.174,
-     "sum": 5.729,
-     "t201": 5.555
+     "rt": 0.041,
+     "sum": 5.612,
+     "t201": 5.571
     },
     {
      "car": "bdl_voyage_dta_sulask",
@@ -271,6 +279,14 @@
   },
   "bdl_velopark_dragbdlnoprepclassic": {
    "LISTA": [
+    {
+     "car": "bdl_chevette_fibra_miguel",
+     "date": "2026-11-28T22:06:40",
+     "pilot": "Nunes",
+     "rt": 0.0,
+     "sum": 4.524,
+     "t201": 4.524
+    },
     {
      "car": "bdl_gol_g4_alfacebrutal_4x4",
      "date": "2026-11-20T07:16:11",
