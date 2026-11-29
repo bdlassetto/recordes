@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T23:39:55",
+ "generated_at": "2026-11-29T12:45:18",
  "tracks": {
   "bdl_race_valley_noprep": {
    "TOYO": [
@@ -137,11 +137,11 @@
     },
     {
      "car": "bdl_gol_bola_gti_toyo",
-     "date": "2026-11-22T04:30:17",
+     "date": "2026-11-29T04:15:00",
      "pilot": "xburguer",
-     "rt": 0.023,
-     "sum": 6.978,
-     "t201": 6.955
+     "rt": 0.026,
+     "sum": 6.969,
+     "t201": 6.943
     },
     {
      "car": "bdl_gol_bola_gti_toyo",
