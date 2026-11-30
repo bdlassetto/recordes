@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T12:45:18",
+ "generated_at": "2026-11-30T11:53:05",
  "tracks": {
   "bdl_race_valley_noprep": {
    "TOYO": [
@@ -97,11 +97,19 @@
    "TOYO": [
     {
      "car": "bdl_gol_bola_gti_toyo",
-     "date": "2026-11-22T21:30:36",
+     "date": "2026-11-30T04:54:16",
      "pilot": "Felps #0265",
-     "rt": 0.022,
-     "sum": 6.844,
-     "t201": 6.822
+     "rt": 0.001,
+     "sum": 6.823,
+     "t201": 6.823
+    },
+    {
+     "car": "bdl_gol_bola_gti_toyo",
+     "date": "2026-11-30T04:35:48",
+     "pilot": "xburguer",
+     "rt": 0.0,
+     "sum": 6.876,
+     "t201": 6.875
     },
     {
      "car": "bdl_gol_bola_gti_toyo",
@@ -134,14 +142,6 @@
      "rt": 0.036,
      "sum": 6.964,
      "t201": 6.928
-    },
-    {
-     "car": "bdl_gol_bola_gti_toyo",
-     "date": "2026-11-29T04:15:00",
-     "pilot": "xburguer",
-     "rt": 0.026,
-     "sum": 6.969,
-     "t201": 6.943
     },
     {
      "car": "bdl_gol_bola_gti_toyo",
