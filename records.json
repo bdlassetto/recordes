@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T13:57:16",
+ "generated_at": "2026-12-03T16:13:00",
  "tracks": {
   "bdl_race_valley_noprep": {
    "TOYO": [
@@ -152,12 +152,12 @@
      "t201": 6.976
     },
     {
-     "car": "bdl_gol_g4_wesley_toyo",
-     "date": "2026-11-28T23:05:54",
+     "car": "bdl_gol_g4_toyo",
+     "date": "2026-12-02T22:35:34",
      "pilot": "resende",
-     "rt": 0.165,
-     "sum": 7.196,
-     "t201": 7.031
+     "rt": 0.018,
+     "sum": 7.033,
+     "t201": 7.015
     },
     {
      "car": "bdl_gol_ls",
