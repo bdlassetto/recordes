@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:13:00",
+ "generated_at": "2026-12-05T16:29:56",
  "tracks": {
   "bdl_race_valley_noprep": {
    "TOYO": [
@@ -160,6 +160,14 @@
      "t201": 7.015
     },
     {
+     "car": "bdl_gol_g4_toyo",
+     "date": "2026-12-05T14:13:42",
+     "pilot": "Bruno #07",
+     "rt": 0.142,
+     "sum": 7.124,
+     "t201": 6.982
+    },
+    {
      "car": "bdl_gol_ls",
      "date": "2026-11-23T02:15:18",
      "pilot": "Rafael",
@@ -250,6 +258,14 @@
      "rt": 0.087,
      "sum": 5.57,
      "t201": 5.483
+    },
+    {
+     "car": "bdl_gol_g4_bravo",
+     "date": "2026-12-05T14:31:58",
+     "pilot": "Bruno #07",
+     "rt": 0.023,
+     "sum": 5.581,
+     "t201": 5.558
     },
     {
      "car": "bdl_gol_quadrado_95_dta",
