@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:13:53",
+ "generated_at": "2026-12-19T17:12:32",
  "tracks": {
   "bdl_curitiba21_drag": {
    "STT": [
@@ -42,6 +42,14 @@
      "rt": 0.114,
      "sum": 8.473,
      "t201": 8.359
+    },
+    {
+     "car": "bdl_opala_stt",
+     "date": "2026-12-19T16:53:55",
+     "pilot": "Player",
+     "rt": 0.164,
+     "sum": 9.558,
+     "t201": 9.394
     }
    ]
   },
