@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T20:15:07",
+ "generated_at": "2026-12-26T22:52:14",
  "tracks": {
   "bdl_curitiba21_drag": {
    "STT": [
@@ -34,6 +34,14 @@
      "rt": 0.056,
      "sum": 7.486,
      "t201": 7.429
+    },
+    {
+     "car": "bdl_opala_stt",
+     "date": "2026-12-26T19:35:23",
+     "pilot": "BRIZADO",
+     "rt": 0.493,
+     "sum": 8.036,
+     "t201": 7.543
     },
     {
      "car": "bdl_caravan_stt_braga",
