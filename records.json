@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:52:14",
+ "generated_at": "2026-12-31T01:23:12",
  "tracks": {
   "bdl_curitiba21_drag": {
    "STT": [
@@ -44,12 +44,12 @@
      "t201": 7.543
     },
     {
-     "car": "bdl_caravan_stt_braga",
-     "date": "2026-12-05T18:16:26",
+     "car": "bdl_caravan_stt",
+     "date": "2026-12-30T23:55:27",
      "pilot": "Douglas #1207",
-     "rt": 0.127,
-     "sum": 8.372,
-     "t201": 8.245
+     "rt": 0.113,
+     "sum": 8.129,
+     "t201": 8.017
     },
     {
      "car": "bdl_opala_stt",
@@ -378,6 +378,14 @@
      "rt": 0.044,
      "sum": 4.58,
      "t201": 4.537
+    },
+    {
+     "car": "bdl_fuscredo",
+     "date": "2026-12-30T23:18:33",
+     "pilot": "Douglas #1207",
+     "rt": 0.079,
+     "sum": 4.777,
+     "t201": 4.697
     },
     {
      "car": "bdl_opala_bs",
